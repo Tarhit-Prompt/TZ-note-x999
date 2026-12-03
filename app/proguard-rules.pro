@@ -1,0 +1,3 @@
+-keepattributes *Annotation*
+-keepclassmembers class com.tzerone.tznotes.model.** { *; }
+-dontwarn com.google.firebase.**
